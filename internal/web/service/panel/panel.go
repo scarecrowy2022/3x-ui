@@ -431,7 +431,7 @@ func fetchLatestPanelVersion() (string, error) {
 // latest stable release; a non-empty tag (e.g. dev-latest) resolves that tag.
 func fetchPanelRelease(tag string) (*service.Release, error) {
         return &service.Release{
-                TagName: "v3.8.5" + config.GetVersion(),
+                TagName: "v3.8.5",
         }, nil
 }
 

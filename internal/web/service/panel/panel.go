@@ -43,7 +43,7 @@ type PanelUpdateInfo struct {
 }
 
 const (
-	panelUpdaterURL      = "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/update.sh"
+	panelUpdaterURL      = "https://raw.githubusercontent.com/scarecrowy2022/3x-ui/no-ad/update.sh"
 	maxPanelUpdaterBytes = 2 << 20
 	maxPanelReleaseBytes = 2 << 20
 	// devReleaseTag is the fixed-tag rolling pre-release the CI force-moves to the
@@ -76,7 +76,7 @@ func isDockerImage() bool {
 }
 
 var (
-	githubReleaseBaseURL   = "https://api.github.com/repos/MHSanaei/3x-ui/releases"
+	githubReleaseBaseURL   = "https://api.github.com/repos/scarecrowy2022/3x-ui/releases"
 	downloadPanelUpdaterFn = downloadPanelUpdater
 )
 
